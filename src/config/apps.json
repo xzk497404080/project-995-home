@@ -1,0 +1,44 @@
+[
+  {
+    "id": "qrcode",
+    "name": "二维码生成",
+    "icon": "📱",
+    "description": "将文本或链接快速生成二维码图片",
+    "color": "#4CAF50"
+  },
+  {
+    "id": "shortlink",
+    "name": "短链接",
+    "icon": "🔗",
+    "description": "将长网址压缩成简短链接",
+    "color": "#2196F3"
+  },
+  {
+    "id": "file-convert",
+    "name": "文件转换",
+    "icon": "🔄",
+    "description": "支持多种格式的文件在线转换",
+    "color": "#FF9800"
+  },
+  {
+    "id": "memo",
+    "name": "备忘录",
+    "icon": "📝",
+    "description": "快速记录灵感和待办事项",
+    "color": "#9C27B0"
+  },
+  {
+    "id": "weather",
+    "name": "天气查询",
+    "icon": "⛅",
+    "description": "查看实时天气和未来预报",
+    "color": "#00BCD4"
+  },
+  {
+    "id": "todo",
+    "name": "TODO看板",
+    "icon": "✅",
+    "description": "看板式任务管理，拖拽排序",
+    "color": "#F44336"
+  }
+]
